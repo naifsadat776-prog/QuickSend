@@ -1,0 +1,4 @@
+Card Serial: T1
+Title: Login Module
+Description: Provides secure login authentication for customers, merchants, and administrators to access the QuickSend application.
+Assignee: Tabeb Yeasa
